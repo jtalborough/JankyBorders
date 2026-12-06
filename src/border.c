@@ -110,7 +110,7 @@ static void border_draw_content(struct border* border, CGContextRef context, CGR
                                        gradient_dir          );
     if (!gradient) {
       color_style.stype = COLOR_STYLE_SOLID;
-      drawing_set_stroke_and_fill(border->context,
+      drawing_set_stroke_and_fill(context,
                                   color_style.gradient.color1,
                                   false                       );
     }
